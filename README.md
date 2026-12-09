@@ -1,8 +1,12 @@
 <h1 align="center">Hi 👋, I'm Nour Eldeen</h1>
 <h3 align="center">
-  <del>A passionate Mobile developer from Egypt</del><br>
-  <sub><em>was.</em></sub><br>
-  I do IT now.
+  <del>Flutter Developer</del><br>
+  <sub>Career path not found.</sub><br>
+  Currently troubleshooting life.
+</h3>
+<h3 align="center">
+  <sub>It was a good run.</sub><br>
+  Now fixing problems I didn't create.
 </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nour1245&label=Profile%20views&color=0e75b6&style=flat" alt="nour1245" /> </p>
